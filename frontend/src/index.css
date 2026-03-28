@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Libre Baskerville", serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-light: var(--surface-light);
+  --color-gold: #D4AF37;
+  --color-gold-muted: #A68A2D;
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-border: var(--border);
+}
+
+:root {
+  --bg: #0A0B0D;
+  --surface: #14161A;
+  --surface-light: #1C1F26;
+  --ink: #E0E0E0;
+  --ink-muted: #8E9299;
+  --border: #2D3139;
+}
+
+.light {
+  --bg: #F5F5F5;
+  --surface: #FFFFFF;
+  --surface-light: #EBEBEB;
+  --ink: #1A1A1A;
+  --ink-muted: #666666;
+  --border: #E0E0E0;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-ink font-sans antialiased transition-colors duration-300;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');

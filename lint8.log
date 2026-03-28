@@ -1,0 +1,134 @@
+﻿
+> aslicheck@0.1.0 lint
+> eslint
+
+
+C:\Hackolympus\sach-ya-jhut\components\HistoryPanel.tsx
+  18:9  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Hackolympus\sach-ya-jhut\components\HistoryPanel.tsx:18:9
+  16 |     if (stored) {
+  17 |       try {
+> 18 |         setEntries(JSON.parse(stored));
+     |         ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  19 |       } catch {
+  20 |         setEntries([]);
+  21 |       }  react-hooks/set-state-in-effect
+
+C:\Hackolympus\sach-ya-jhut\components\InputTabs.tsx
+  85:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Hackolympus\sach-ya-jhut\frontend\src\App.tsx
+    2:71   warning  'ChevronRight' is defined but never used                                                                                                                                                                                                                                                 @typescript-eslint/no-unused-vars
+    2:85   warning  'Info' is defined but never used                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+    2:91   warning  'ShieldCheck' is defined but never used                                                                                                                                                                                                                                                  @typescript-eslint/no-unused-vars
+    2:119  warning  'Sparkles' is defined but never used                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+    2:134  warning  'LogIn' is defined but never used                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+    2:160  warning  'Bookmark' is defined but never used                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+    2:170  warning  'BookmarkCheck' is defined but never used                                                                                                                                                                                                                                                @typescript-eslint/no-unused-vars
+    2:185  warning  'FileText' is defined but never used                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+  242:23   error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  242:221  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  356:98   error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  523:11   warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Hackolympus\sach-ya-jhut\frontend\src\LoginView.tsx
+  3:18  warning  'AnimatePresence' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Hackolympus\sach-ya-jhut\frontend\src\types.ts
+  1:8  warning  'React' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Hackolympus\sach-ya-jhut\lib\factcheck.ts
+  23:53  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Hackolympus\sach-ya-jhut\lib\gemini.ts
+  64:12  warning  'e' is defined but never used  @typescript-eslint/no-unused-vars
+  99:12  warning  'e' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Hackolympus\sach-ya-jhut\lib\news.ts
+  22:55  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Hackolympus\sach-ya-jhut\lib\search.ts
+  23:57  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Hackolympus\sach-ya-jhut\replace-css.js
+  1:12  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  2:14  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Hackolympus\sach-ya-jhut\src\app\analyzer\page.tsx
+    4:20   warning  'CheckCircle2' is defined but never used                                                                                                                                                                                                                                                 @typescript-eslint/no-unused-vars
+    4:43   warning  'Info' is defined but never used                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+    4:49   warning  'ExternalLink' is defined but never used                                                                                                                                                                                                                                                 @typescript-eslint/no-unused-vars
+    4:120  warning  'FileText' is defined but never used                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+    4:133  warning  'HardDrive' is defined but never used                                                                                                                                                                                                                                                    @typescript-eslint/no-unused-vars
+   53:19   error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+  113:23   warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  230:95   error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  230:117  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  276:55   error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+  284:63   error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+
+C:\Hackolympus\sach-ya-jhut\src\app\api\chat\route.ts
+  18:46  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  32:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Hackolympus\sach-ya-jhut\src\app\api\check\route.ts
+  57:26  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  58:20  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  59:22  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  98:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Hackolympus\sach-ya-jhut\src\app\api\extract-claims\route.ts
+  15:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Hackolympus\sach-ya-jhut\src\app\api\preprocess\route.ts
+  21:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Hackolympus\sach-ya-jhut\src\app\api\translate\route.ts
+  27:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Hackolympus\sach-ya-jhut\src\app\assistant\page.tsx
+   14:10  error  Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+  163:18  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Hackolympus\sach-ya-jhut\src\app\page.tsx
+    4:71   warning  'ChevronRight' is defined but never used                                                                                                                                                                                                                                                 @typescript-eslint/no-unused-vars
+    4:85   warning  'Info' is defined but never used                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+    4:91   warning  'ShieldCheck' is defined but never used                                                                                                                                                                                                                                                  @typescript-eslint/no-unused-vars
+    4:119  warning  'Sparkles' is defined but never used                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+    4:134  warning  'LogIn' is defined but never used                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+    4:160  warning  'Bookmark' is defined but never used                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+    4:170  warning  'BookmarkCheck' is defined but never used                                                                                                                                                                                                                                                @typescript-eslint/no-unused-vars
+    4:185  warning  'FileText' is defined but never used                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+  244:23   error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  244:221  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  358:98   error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  525:11   warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Hackolympus\sach-ya-jhut\src\components\InvestigationView.tsx
+   19:48  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  153:50  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Hackolympus\sach-ya-jhut\src\components\LoginView.tsx
+  3:18  warning  'AnimatePresence' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Hackolympus\sach-ya-jhut\src\components\PostCard.tsx
+  101:13  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Hackolympus\sach-ya-jhut\src\components\RightSidebar.tsx
+  8:8  warning  'Link' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Hackolympus\sach-ya-jhut\src\components\Sidebar.tsx
+  5:10  warning  'cn' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Hackolympus\sach-ya-jhut\src\lib\frontend-types.ts
+  1:8  warning  'React' is defined but never used  @typescript-eslint/no-unused-vars
+
+Γ£û 64 problems (30 errors, 34 warnings)
+
